@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Axe Hair Salon - Panipat</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="nav-trigger text-2xl font-bold font-serif text-gray-900">Axe Hair Salon</a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="nav-link nav-trigger active">Home</a>
+                <a href="#services" class="nav-link nav-trigger">Services</a>
+                <a href="#stylists" class="nav-link nav-trigger">Our Stylists</a>
+                <a href="#gallery" class="nav-link nav-trigger">Gallery</a>
+                <a href="#about" class="nav-link nav-trigger">About Us</a>
+                <a href="#contact" class="nav-link nav-trigger">Contact</a>
+            </div>
+            <a href="#contact"
+                class="nav-trigger hidden md:inline-block bg-gray-800 text-white py-2 px-5 rounded-full hover:bg-gray-700 transition">Book
+                Now</a>
+            <button id="mobile-menu-button" class="md:hidden">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7">
+                    </path>
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4 space-y-2">
+            <a href="#home" class="block nav-link nav-trigger active">Home</a>
+            <a href="#services" class="block nav-link nav-trigger">Services</a>
+            <a href="#stylists" class="block nav-link nav-trigger">Our Stylists</a>
+            <a href="#gallery" class="block nav-link nav-trigger">Gallery</a>
+            <a href="#about" class="block nav-link nav-trigger">About Us</a>
+            <a href="#contact" class="block nav-link nav-trigger">Contact & Booking</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page 1: Home -->
+        <section id="home" class="page active">
+            <!-- Hero Section -->
+            <div class="hero-bg text-white">
+                <div class="bg-black bg-opacity-50 min-h-[60vh] flex items-center">
+                    <div class="container mx-auto px-6 text-center">
+                        <h1 class="text-4xl md:text-6xl font-bold mb-4">Crafting Style in the Heart of Panipat.</h1>
+                        <p class="text-lg md:text-xl mb-8">Experience the art of hair with our team of expert stylists.
+                        </p>
+                        <a href="#contact"
+                            class="nav-trigger bg-white text-gray-900 font-bold py-3 px-8 rounded-full text-lg hover:bg-gray-200 transition">Book
+                            Your Appointment</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Services Section -->
+            <div class="py-16 bg-white">
+                <div class="container mx-auto px-6 text-center">
+                    <h2 class="text-3xl font-bold mb-2">Our Signature Services</h2>
+                    <p class="text-gray-600 mb-12">We offer a wide range of services to make you look and feel your
+                        best.</p>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3">Precision Haircuts</h3>
+                            <p>Our stylists are trained in the latest techniques to create a look that is tailored to
+                                your unique style and face shape.</p>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3">Vibrant Hair Colour</h3>
+                            <p>From subtle highlights to bold transformations, our colour experts use premium products
+                                to achieve stunning, long-lasting results.</p>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-3">Luxury Bridal Packages</h3>
+                            <p>Let us make your special day even more memorable with our bespoke bridal hair and makeup
+                                services.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial Section -->
+            <div class="py-16 bg-gray-50">
+                <div class="container mx-auto px-6 text-center">
+                    <h2 class="text-3xl font-bold mb-8">What Our Clients Say</h2>
+                    <div class="max-w-3xl mx-auto">
+                        <div class="p-8 bg-white rounded-xl shadow-md">
+                            <p class="text-lg italic text-gray-700">"Axe Hair Salon is my go-to place in Panipat. The
+                                staff is incredibly professional and talented. I always walk out feeling like a new
+                                person. Highly recommended!"</p>
+                            <p class="mt-4 font-semibold text-gray-900">- Priya S.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 2: Services -->
+        <section id="services" class="page py-16">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h1 class="text-4xl font-bold">Our Services & Pricing</h1>
+                    <p class="text-gray-600 mt-2">Premium services at competitive prices. All prices are in INR (₹).</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Haircuts & Styling -->
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h2 class="text-2xl font-semibold mb-4 border-b pb-2">Haircuts & Styling</h2>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex justify-between"><span>Men's Haircut</span> <strong>₹250</strong></li>
+                            <li class="flex justify-between"><span>Women's Haircut</span> <strong>₹500+</strong></li>
+                            <li class="flex justify-between"><span>Kid's Haircut</span> <strong>₹200</strong></li>
+                            <li class="flex justify-between"><span>Blow Dry / Styling</span> <strong>₹300+</strong></li>
+                            <li class="flex justify-between"><span>Hair Updo</span> <strong>₹800+</strong></li>
+                        </ul>
+                    </div>
+                    <!-- Hair Colour -->
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h2 class="text-2xl font-semibold mb-4 border-b pb-2">Hair Colour</h2>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex justify-between"><span>Root Touch-up</span> <strong>₹1200+</strong></li>
+                            <li class="flex justify-between"><span>Global Colour</span> <strong>₹3000+</strong></li>
+                            <li class="flex justify-between"><span>Highlights / Lowlights</span> <strong>₹3500+</strong>
+                            </li>
+                            <li class="flex justify-between"><span>Balayage / Ombré</span> <strong>₹5000+</strong></li>
+                        </ul>
+                    </div>
+                    <!-- Hair Treatments -->
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h2 class="text-2xl font-semibold mb-4 border-b pb-2">Treatments</h2>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex justify-between"><span>Keratin Treatment</span> <strong>₹4500+</strong></li>
+                            <li class="flex justify-between"><span>Hair Spa</span> <strong>₹800</strong></li>
+                            <li class="flex justify-between"><span>Scalp Treatment</span> <strong>₹1000</strong></li>
+                            <li class="flex justify-between"><span>Olaplex Treatment</span> <strong>₹1500</strong></li>
+                        </ul>
+                    </div>
+                    <!-- Bridal & Special Occasions -->
+                    <div class="bg-white p-6 rounded-lg shadow-md md:col-span-2 lg:col-span-3">
+                        <h2 class="text-2xl font-semibold mb-4 border-b pb-2">Bridal & Special Occasions</h2>
+                        <p class="text-gray-700">We offer custom packages for bridal hair, makeup, and pre-bridal
+                            services. Please contact us for a personalized consultation and quote.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 3: Our Stylists -->
+        <section id="stylists" class="page py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h1 class="text-4xl font-bold">Meet Our Expert Team</h1>
+                    <p class="text-gray-600 mt-2">The creative minds behind your perfect look.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    <div class="text-center">
+                        <img src="https://placehold.co/400x400/e2e8f0/333333?text=Rohan" alt="Stylist Rohan"
+                            class="mx-auto rounded-full w-48 h-48 object-cover mb-4 shadow-lg">
+                        <h3 class="text-xl font-semibold">Rohan Sharma</h3>
+                        <p class="text-gray-500">Senior Stylist & Founder</p>
+                        <p class="mt-2 text-sm text-gray-700">With over 15 years of experience, Rohan is a master of
+                            precision cutting and classic styles.</p>
+                    </div>
+                    <div class="text-center">
+                        <img src="https://placehold.co/400x400/e2e8f0/333333?text=Anita" alt="Stylist Anita"
+                            class="mx-auto rounded-full w-48 h-48 object-cover mb-4 shadow-lg">
+                        <h3 class="text-xl font-semibold">Anita Verma</h3>
+                        <p class="text-gray-500">Colour Specialist</p>
+                        <p class="mt-2 text-sm text-gray-700">Anita brings passion and artistry to hair colour,
+                            specializing in balayage and vibrant transformations.</p>
+                    </div>
+                    <div class="text-center">
+                        <img src="https://placehold.co/400x400/e2e8f0/333333?text=Vikram" alt="Stylist Vikram"
+                            class="mx-auto rounded-full w-48 h-48 object-cover mb-4 shadow-lg">
+                        <h3 class="text-xl font-semibold">Vikram Singh</h3>
+                        <p class="text-gray-500">Men's Grooming Expert</p>
+                        <p class="mt-2 text-sm text-gray-700">Vikram is an expert in modern men's haircuts, beard
+                            styling, and traditional grooming techniques.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 4: Gallery -->
+        <section id="gallery" class="page py-16">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h1 class="text-4xl font-bold">Our Work</h1>
+                    <p class="text-gray-600 mt-2">A glimpse into the transformations we create.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <img src="https://placehold.co/600x600/a0aec0/ffffff?text=Balayage" alt="Balayage Transformation"
+                        class="gallery-img rounded-lg shadow-md">
+                    <img src="https://placehold.co/600x600/a0aec0/ffffff?text=Bridal+Hair" alt="Bridal Hair Updo"
+                        class="gallery-img rounded-lg shadow-md">
+                    <img src="https://placehold.co/600x600/a0aec0/ffffff?text=Men's+Fade" alt="Men's Fade Haircut"
+                        class="gallery-img rounded-lg shadow-md">
+                    <img src="https://placehold.co/600x600/a0aec0/ffffff?text=Bob+Cut" alt="Modern Bob Cut"
+                        class="gallery-img rounded-lg shadow-md">
+                    <img src="https://placehold.co/600x600/a0aec0/ffffff?text=Vibrant+Color" alt="Vibrant Hair Color"
+                        class="gallery-img rounded-lg shadow-md">
+                    <img src="https://placehold.co/600x600/a0aec0/ffffff?text=Hair+Styling" alt="Elegant Hair Styling"
+                        class="gallery-img rounded-lg shadow-md">
+                    <img src="https://placehold.co/600x600/a0aec0/ffffff?text=Highlights" alt="Subtle Highlights"
+                        class="gallery-img rounded-lg shadow-md">
+                    <img src="https://placehold.co/600x600/a0aec0/ffffff?text=Keratin" alt="Keratin Smoothening"
+                        class="gallery-img rounded-lg shadow-md">
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 5: About Us -->
+        <section id="about" class="page py-16 bg-white">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <div class="text-center mb-12">
+                    <h1 class="text-4xl font-bold">Our Story</h1>
+                    <p class="text-gray-600 mt-2">More than just a salon.</p>
+                </div>
+                <div class="space-y-6 text-lg text-gray-700 text-center leading-relaxed">
+                    <p>Founded in 2015, Axe Hair Salon was born from a passion for the craft of hairdressing and a
+                        desire to bring a world-class salon experience to the people of Panipat. Our founder, Rohan
+                        Sharma, envisioned a place where clients could receive exceptional service in a friendly,
+                        relaxing, and stylish environment.</p>
+                    <p>Our mission is simple: to make every client look and feel their absolute best. We believe that a
+                        great haircut can be transformative, and we are dedicated to providing personalized
+                        consultations and services that are perfectly suited to each individual's style and needs.</p>
+                    <p>We use only the highest quality professional products and are committed to continuous education,
+                        ensuring our team is always up-to-date with the latest trends and techniques in the hair and
+                        beauty industry.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 6: Contact & Booking -->
+        <section id="contact" class="page py-16">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h1 class="text-4xl font-bold">Contact Us & Book Online</h1>
+                    <p class="text-gray-600 mt-2">We can't wait to see you. Book your next appointment today!</p>
+                </div>
+                <div class="grid lg:grid-cols-2 gap-12 bg-white p-8 rounded-xl shadow-lg">
+                    <!-- Contact Info & Map -->
+                    <div class="space-y-6">
+                        <div>
+                            <h2 class="text-2xl font-semibold mb-4">Visit Us</h2>
+                            <p class="text-lg">Shop No. 12, GT Road, Near Model Town,<br>Panipat, Haryana, 132103</p>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold">Phone</h3>
+                            <p class="text-lg"><a href="tel:+919876543210" class="hover:text-gray-900">+91 98765
+                                    43210</a></p>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold">Email</h3>
+                            <p class="text-lg"><a href="mailto:contact@axehairsalon.com"
+                                    class="hover:text-gray-900">contact@axehairsalon.com</a></p>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold">Hours</h3>
+                            <p class="text-lg">Tuesday - Sunday: 10:00 AM - 8:00 PM</p>
+                            <p class="text-lg">Monday: Closed</p>
+                        </div>
+                        <div class="h-64 mt-4 rounded-lg overflow-hidden">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55648.16393524675!2d76.9287343469848!3d29.39093353590454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ddadd6a67646b%3A0xbf3025887220e87!2sPanipat%2C%20Haryana!5e0!3m2!1sen!2sin!4v1661775815340!5m2!1sen!2sin"
+                                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+
+                    <!-- Booking Form -->
+                    <div>
+                        <h2 class="text-2xl font-semibold mb-4">Request an Appointment</h2>
+                        <form id="booking-form" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                <input type="text" id="name" name="name" required
+                                    class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-gray-500 focus:border-gray-500">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required
+                                    class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-gray-500 focus:border-gray-500">
+                            </div>
+                            <div>
+                                <label for="service" class="block text-sm font-medium text-gray-700">Preferred
+                                    Service</label>
+                                <select id="service" name="service" required
+                                    class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-gray-500 focus:border-gray-500">
+                                    <option>Men's Haircut</option>
+                                    <option>Women's Haircut</option>
+                                    <option>Global Colour</option>
+                                    <option>Balayage / Ombré</option>
+                                    <option>Keratin Treatment</option>
+                                    <option>Bridal Consultation</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="date" class="block text-sm font-medium text-gray-700">Preferred Date</label>
+                                <input type="date" id="date" name="date" required
+                                    class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-gray-500 focus:border-gray-500">
+                            </div>
+                            <button type="submit"
+                                class="w-full bg-gray-800 text-white py-3 px-4 rounded-md hover:bg-gray-700 font-semibold transition">Submit
+                                Request</button>
+                        </form>
+                        <div id="form-message" class="mt-4 text-center"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Axe Hair Salon. All Rights Reserved.</p>
+            <p class="text-sm text-gray-400">Designed with passion in Panipat.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
